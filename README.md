@@ -68,7 +68,7 @@ Topics you'll see across my GitHub and LinkedIn include:
 
 ## 🎓 Selected Credentials
 
-* **AWS Certified Developer – Associate**
+* **AWS Certified Developer – Associate** [Badges](https://www.credly.com/users/mo-ramadan-hamza/badges/credly)  
 
 I keep the focus here on engineering work and the systems I'm building. Additional professional credentials and experience are available on LinkedIn.
 
