@@ -69,7 +69,6 @@ Topics you'll see across my GitHub and LinkedIn include:
 ## 🎓 Selected Credentials
 
 * **AWS Certified Developer – Associate**
-* **GitHub Developer Program Member**
 
 I keep the focus here on engineering work and the systems I'm building. Additional professional credentials and experience are available on LinkedIn.
 
